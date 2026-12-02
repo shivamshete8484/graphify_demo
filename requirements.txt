@@ -1,0 +1,7 @@
+google-adk==2.15.1
+mcp==2.3.0
+gradio==6.33.0
+networkx==3.7
+python-dotenv==1.2.4
+# Only needed for real_graphify_client.py (the real graphify MCP server):
+graphifyy[mcp]==0.9.124

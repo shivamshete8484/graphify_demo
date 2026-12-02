@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Secrets: keep your real .env local, commit only the template
+.env
+!.env.example
+
+# Output graphify writes if you run it inside this folder
+graphify-out/
+
+# Gradio temp files
+.gradio/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

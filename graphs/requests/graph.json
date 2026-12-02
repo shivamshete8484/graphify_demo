@@ -1,0 +1,5578 @@
+{
+ "directed": true,
+ "multigraph": false,
+ "graph": {
+  "name": "requests",
+  "source": "C:\\Users\\shete\\AppData\\Roaming\\Python\\Python312\\site-packages\\requests"
+ },
+ "nodes": [
+  {
+   "id": "requests",
+   "label": "requests",
+   "kind": "module",
+   "source_file": "__init__.py",
+   "line": 1
+  },
+  {
+   "id": "requests.check_compatibility",
+   "label": "check_compatibility",
+   "kind": "function",
+   "source_file": "__init__.py",
+   "line": 58
+  },
+  {
+   "id": "requests._check_cryptography",
+   "label": "_check_cryptography",
+   "kind": "function",
+   "source_file": "__init__.py",
+   "line": 93
+  },
+  {
+   "id": "requests.__version__",
+   "label": "requests.__version__",
+   "kind": "module",
+   "source_file": "__version__.py",
+   "line": 1
+  },
+  {
+   "id": "requests._internal_utils",
+   "label": "requests._internal_utils",
+   "kind": "module",
+   "source_file": "_internal_utils.py",
+   "line": 1
+  },
+  {
+   "id": "requests._internal_utils.to_native_string",
+   "label": "to_native_string",
+   "kind": "function",
+   "source_file": "_internal_utils.py",
+   "line": 25
+  },
+  {
+   "id": "requests._internal_utils.unicode_is_ascii",
+   "label": "unicode_is_ascii",
+   "kind": "function",
+   "source_file": "_internal_utils.py",
+   "line": 38
+  },
+  {
+   "id": "requests.adapters",
+   "label": "requests.adapters",
+   "kind": "module",
+   "source_file": "adapters.py",
+   "line": 1
+  },
+  {
+   "id": "requests.adapters._urllib3_request_context",
+   "label": "_urllib3_request_context",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 90
+  },
+  {
+   "id": "requests.adapters.BaseAdapter",
+   "label": "BaseAdapter",
+   "kind": "class",
+   "source_file": "adapters.py",
+   "line": 137
+  },
+  {
+   "id": "requests.adapters.BaseAdapter.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 140
+  },
+  {
+   "id": "requests.adapters.BaseAdapter.send",
+   "label": "send",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 143
+  },
+  {
+   "id": "requests.adapters.BaseAdapter.close",
+   "label": "close",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 162
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter",
+   "label": "HTTPAdapter",
+   "kind": "class",
+   "source_file": "adapters.py",
+   "line": 167
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 202
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.__getstate__",
+   "label": "__getstate__",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 224
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.__setstate__",
+   "label": "__setstate__",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 227
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.init_poolmanager",
+   "label": "init_poolmanager",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 240
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "label": "proxy_manager_for",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 266
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.cert_verify",
+   "label": "cert_verify",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 304
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.build_response",
+   "label": "build_response",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 359
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
+   "label": "build_connection_pool_key_attributes",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 396
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "label": "get_connection_with_tls_context",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 446
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.get_connection",
+   "label": "get_connection",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 495
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.close",
+   "label": "close",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 536
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.request_url",
+   "label": "request_url",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 546
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.add_headers",
+   "label": "add_headers",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 578
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.proxy_headers",
+   "label": "proxy_headers",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 592
+  },
+  {
+   "id": "requests.adapters.HTTPAdapter.send",
+   "label": "send",
+   "kind": "function",
+   "source_file": "adapters.py",
+   "line": 613
+  },
+  {
+   "id": "requests.api",
+   "label": "requests.api",
+   "kind": "module",
+   "source_file": "api.py",
+   "line": 1
+  },
+  {
+   "id": "requests.api.request",
+   "label": "request",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 14
+  },
+  {
+   "id": "requests.api.get",
+   "label": "get",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 62
+  },
+  {
+   "id": "requests.api.options",
+   "label": "options",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 76
+  },
+  {
+   "id": "requests.api.head",
+   "label": "head",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 88
+  },
+  {
+   "id": "requests.api.post",
+   "label": "post",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 103
+  },
+  {
+   "id": "requests.api.put",
+   "label": "put",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 118
+  },
+  {
+   "id": "requests.api.patch",
+   "label": "patch",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 133
+  },
+  {
+   "id": "requests.api.delete",
+   "label": "delete",
+   "kind": "function",
+   "source_file": "api.py",
+   "line": 148
+  },
+  {
+   "id": "requests.auth",
+   "label": "requests.auth",
+   "kind": "module",
+   "source_file": "auth.py",
+   "line": 1
+  },
+  {
+   "id": "requests.auth._basic_auth_str",
+   "label": "_basic_auth_str",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 25
+  },
+  {
+   "id": "requests.auth.AuthBase",
+   "label": "AuthBase",
+   "kind": "class",
+   "source_file": "auth.py",
+   "line": 69
+  },
+  {
+   "id": "requests.auth.AuthBase.__call__",
+   "label": "__call__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 72
+  },
+  {
+   "id": "requests.auth.HTTPBasicAuth",
+   "label": "HTTPBasicAuth",
+   "kind": "class",
+   "source_file": "auth.py",
+   "line": 76
+  },
+  {
+   "id": "requests.auth.HTTPBasicAuth.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 79
+  },
+  {
+   "id": "requests.auth.HTTPBasicAuth.__eq__",
+   "label": "__eq__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 83
+  },
+  {
+   "id": "requests.auth.HTTPBasicAuth.__ne__",
+   "label": "__ne__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 91
+  },
+  {
+   "id": "requests.auth.HTTPBasicAuth.__call__",
+   "label": "__call__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 94
+  },
+  {
+   "id": "requests.auth.HTTPProxyAuth",
+   "label": "HTTPProxyAuth",
+   "kind": "class",
+   "source_file": "auth.py",
+   "line": 99
+  },
+  {
+   "id": "requests.auth.HTTPProxyAuth.__call__",
+   "label": "__call__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 102
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth",
+   "label": "HTTPDigestAuth",
+   "kind": "class",
+   "source_file": "auth.py",
+   "line": 107
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 110
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.init_per_thread_state",
+   "label": "init_per_thread_state",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 116
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.build_digest_header",
+   "label": "build_digest_header",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 126
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.handle_redirect",
+   "label": "handle_redirect",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 236
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.handle_401",
+   "label": "handle_401",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 241
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.__call__",
+   "label": "__call__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 285
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.__eq__",
+   "label": "__eq__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 305
+  },
+  {
+   "id": "requests.auth.HTTPDigestAuth.__ne__",
+   "label": "__ne__",
+   "kind": "function",
+   "source_file": "auth.py",
+   "line": 313
+  },
+  {
+   "id": "requests.certs",
+   "label": "requests.certs",
+   "kind": "module",
+   "source_file": "certs.py",
+   "line": 1
+  },
+  {
+   "id": "requests.compat",
+   "label": "requests.compat",
+   "kind": "module",
+   "source_file": "compat.py",
+   "line": 1
+  },
+  {
+   "id": "requests.compat._resolve_char_detection",
+   "label": "_resolve_char_detection",
+   "kind": "function",
+   "source_file": "compat.py",
+   "line": 18
+  },
+  {
+   "id": "requests.cookies",
+   "label": "requests.cookies",
+   "kind": "module",
+   "source_file": "cookies.py",
+   "line": 1
+  },
+  {
+   "id": "requests.cookies.MockRequest",
+   "label": "MockRequest",
+   "kind": "class",
+   "source_file": "cookies.py",
+   "line": 23
+  },
+  {
+   "id": "requests.cookies.MockRequest.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 35
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_type",
+   "label": "get_type",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 40
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_host",
+   "label": "get_host",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 43
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_origin_req_host",
+   "label": "get_origin_req_host",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 46
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_full_url",
+   "label": "get_full_url",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 49
+  },
+  {
+   "id": "requests.cookies.MockRequest.is_unverifiable",
+   "label": "is_unverifiable",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 69
+  },
+  {
+   "id": "requests.cookies.MockRequest.has_header",
+   "label": "has_header",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 72
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_header",
+   "label": "get_header",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 75
+  },
+  {
+   "id": "requests.cookies.MockRequest.add_header",
+   "label": "add_header",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 78
+  },
+  {
+   "id": "requests.cookies.MockRequest.add_unredirected_header",
+   "label": "add_unredirected_header",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 84
+  },
+  {
+   "id": "requests.cookies.MockRequest.get_new_headers",
+   "label": "get_new_headers",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 87
+  },
+  {
+   "id": "requests.cookies.MockRequest.unverifiable",
+   "label": "unverifiable",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 91
+  },
+  {
+   "id": "requests.cookies.MockRequest.origin_req_host",
+   "label": "origin_req_host",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 95
+  },
+  {
+   "id": "requests.cookies.MockRequest.host",
+   "label": "host",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 99
+  },
+  {
+   "id": "requests.cookies.MockResponse",
+   "label": "MockResponse",
+   "kind": "class",
+   "source_file": "cookies.py",
+   "line": 103
+  },
+  {
+   "id": "requests.cookies.MockResponse.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 110
+  },
+  {
+   "id": "requests.cookies.MockResponse.info",
+   "label": "info",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 117
+  },
+  {
+   "id": "requests.cookies.MockResponse.getheaders",
+   "label": "getheaders",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 120
+  },
+  {
+   "id": "requests.cookies.extract_cookies_to_jar",
+   "label": "extract_cookies_to_jar",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 124
+  },
+  {
+   "id": "requests.cookies.get_cookie_header",
+   "label": "get_cookie_header",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 140
+  },
+  {
+   "id": "requests.cookies.remove_cookie_by_name",
+   "label": "remove_cookie_by_name",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 151
+  },
+  {
+   "id": "requests.cookies.CookieConflictError",
+   "label": "CookieConflictError",
+   "kind": "class",
+   "source_file": "cookies.py",
+   "line": 170
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar",
+   "label": "RequestsCookieJar",
+   "kind": "class",
+   "source_file": "cookies.py",
+   "line": 176
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.get",
+   "label": "get",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 194
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.set",
+   "label": "set",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 206
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.iterkeys",
+   "label": "iterkeys",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 225
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.keys",
+   "label": "keys",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 234
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.itervalues",
+   "label": "itervalues",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 242
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.values",
+   "label": "values",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 251
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.iteritems",
+   "label": "iteritems",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 259
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.items",
+   "label": "items",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 268
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.list_domains",
+   "label": "list_domains",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 277
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.list_paths",
+   "label": "list_paths",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 285
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.multiple_domains",
+   "label": "multiple_domains",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 293
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.get_dict",
+   "label": "get_dict",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 306
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__contains__",
+   "label": "__contains__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 321
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__getitem__",
+   "label": "__getitem__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 327
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__setitem__",
+   "label": "__setitem__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 336
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__delitem__",
+   "label": "__delitem__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 343
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.set_cookie",
+   "label": "set_cookie",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 349
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.update",
+   "label": "update",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 358
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar._find",
+   "label": "_find",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 366
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar._find_no_duplicates",
+   "label": "_find_no_duplicates",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 386
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__getstate__",
+   "label": "__getstate__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 415
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.__setstate__",
+   "label": "__setstate__",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 422
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.copy",
+   "label": "copy",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 428
+  },
+  {
+   "id": "requests.cookies.RequestsCookieJar.get_policy",
+   "label": "get_policy",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 435
+  },
+  {
+   "id": "requests.cookies._copy_cookie_jar",
+   "label": "_copy_cookie_jar",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 440
+  },
+  {
+   "id": "requests.cookies.create_cookie",
+   "label": "create_cookie",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 455
+  },
+  {
+   "id": "requests.cookies.morsel_to_cookie",
+   "label": "morsel_to_cookie",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 492
+  },
+  {
+   "id": "requests.cookies.cookiejar_from_dict",
+   "label": "cookiejar_from_dict",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 521
+  },
+  {
+   "id": "requests.cookies.merge_cookies",
+   "label": "merge_cookies",
+   "kind": "function",
+   "source_file": "cookies.py",
+   "line": 542
+  },
+  {
+   "id": "requests.exceptions",
+   "label": "requests.exceptions",
+   "kind": "module",
+   "source_file": "exceptions.py",
+   "line": 1
+  },
+  {
+   "id": "requests.exceptions.RequestException",
+   "label": "RequestException",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 12
+  },
+  {
+   "id": "requests.exceptions.RequestException.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "exceptions.py",
+   "line": 17
+  },
+  {
+   "id": "requests.exceptions.InvalidJSONError",
+   "label": "InvalidJSONError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 27
+  },
+  {
+   "id": "requests.exceptions.JSONDecodeError",
+   "label": "JSONDecodeError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 31
+  },
+  {
+   "id": "requests.exceptions.JSONDecodeError.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "exceptions.py",
+   "line": 34
+  },
+  {
+   "id": "requests.exceptions.JSONDecodeError.__reduce__",
+   "label": "__reduce__",
+   "kind": "function",
+   "source_file": "exceptions.py",
+   "line": 44
+  },
+  {
+   "id": "requests.exceptions.HTTPError",
+   "label": "HTTPError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 55
+  },
+  {
+   "id": "requests.exceptions.ConnectionError",
+   "label": "ConnectionError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 59
+  },
+  {
+   "id": "requests.exceptions.ProxyError",
+   "label": "ProxyError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 63
+  },
+  {
+   "id": "requests.exceptions.SSLError",
+   "label": "SSLError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 67
+  },
+  {
+   "id": "requests.exceptions.Timeout",
+   "label": "Timeout",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 71
+  },
+  {
+   "id": "requests.exceptions.ConnectTimeout",
+   "label": "ConnectTimeout",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 80
+  },
+  {
+   "id": "requests.exceptions.ReadTimeout",
+   "label": "ReadTimeout",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 87
+  },
+  {
+   "id": "requests.exceptions.URLRequired",
+   "label": "URLRequired",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 91
+  },
+  {
+   "id": "requests.exceptions.TooManyRedirects",
+   "label": "TooManyRedirects",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 95
+  },
+  {
+   "id": "requests.exceptions.MissingSchema",
+   "label": "MissingSchema",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 99
+  },
+  {
+   "id": "requests.exceptions.InvalidSchema",
+   "label": "InvalidSchema",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 103
+  },
+  {
+   "id": "requests.exceptions.InvalidURL",
+   "label": "InvalidURL",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 107
+  },
+  {
+   "id": "requests.exceptions.InvalidHeader",
+   "label": "InvalidHeader",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 111
+  },
+  {
+   "id": "requests.exceptions.InvalidProxyURL",
+   "label": "InvalidProxyURL",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 115
+  },
+  {
+   "id": "requests.exceptions.ChunkedEncodingError",
+   "label": "ChunkedEncodingError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 119
+  },
+  {
+   "id": "requests.exceptions.ContentDecodingError",
+   "label": "ContentDecodingError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 123
+  },
+  {
+   "id": "requests.exceptions.StreamConsumedError",
+   "label": "StreamConsumedError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 127
+  },
+  {
+   "id": "requests.exceptions.RetryError",
+   "label": "RetryError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 131
+  },
+  {
+   "id": "requests.exceptions.UnrewindableBodyError",
+   "label": "UnrewindableBodyError",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 135
+  },
+  {
+   "id": "requests.exceptions.RequestsWarning",
+   "label": "RequestsWarning",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 142
+  },
+  {
+   "id": "requests.exceptions.FileModeWarning",
+   "label": "FileModeWarning",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 146
+  },
+  {
+   "id": "requests.exceptions.RequestsDependencyWarning",
+   "label": "RequestsDependencyWarning",
+   "kind": "class",
+   "source_file": "exceptions.py",
+   "line": 150
+  },
+  {
+   "id": "requests.help",
+   "label": "requests.help",
+   "kind": "module",
+   "source_file": "help.py",
+   "line": 1
+  },
+  {
+   "id": "requests.help._implementation",
+   "label": "_implementation",
+   "kind": "function",
+   "source_file": "help.py",
+   "line": 34
+  },
+  {
+   "id": "requests.help.info",
+   "label": "info",
+   "kind": "function",
+   "source_file": "help.py",
+   "line": 69
+  },
+  {
+   "id": "requests.help.main",
+   "label": "main",
+   "kind": "function",
+   "source_file": "help.py",
+   "line": 128
+  },
+  {
+   "id": "requests.hooks",
+   "label": "requests.hooks",
+   "kind": "module",
+   "source_file": "hooks.py",
+   "line": 1
+  },
+  {
+   "id": "requests.hooks.default_hooks",
+   "label": "default_hooks",
+   "kind": "function",
+   "source_file": "hooks.py",
+   "line": 15
+  },
+  {
+   "id": "requests.hooks.dispatch_hook",
+   "label": "dispatch_hook",
+   "kind": "function",
+   "source_file": "hooks.py",
+   "line": 22
+  },
+  {
+   "id": "requests.models",
+   "label": "requests.models",
+   "kind": "module",
+   "source_file": "models.py",
+   "line": 1
+  },
+  {
+   "id": "requests.models.RequestEncodingMixin",
+   "label": "RequestEncodingMixin",
+   "kind": "class",
+   "source_file": "models.py",
+   "line": 84
+  },
+  {
+   "id": "requests.models.RequestEncodingMixin.path_url",
+   "label": "path_url",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 86
+  },
+  {
+   "id": "requests.models.RequestEncodingMixin._encode_params",
+   "label": "_encode_params",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 107
+  },
+  {
+   "id": "requests.models.RequestEncodingMixin._encode_files",
+   "label": "_encode_files",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 137
+  },
+  {
+   "id": "requests.models.RequestHooksMixin",
+   "label": "RequestHooksMixin",
+   "kind": "class",
+   "source_file": "models.py",
+   "line": 206
+  },
+  {
+   "id": "requests.models.RequestHooksMixin.register_hook",
+   "label": "register_hook",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 207
+  },
+  {
+   "id": "requests.models.RequestHooksMixin.deregister_hook",
+   "label": "deregister_hook",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 218
+  },
+  {
+   "id": "requests.models.Request",
+   "label": "Request",
+   "kind": "class",
+   "source_file": "models.py",
+   "line": 230
+  },
+  {
+   "id": "requests.models.Request.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 258
+  },
+  {
+   "id": "requests.models.Request.__repr__",
+   "label": "__repr__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 292
+  },
+  {
+   "id": "requests.models.Request.prepare",
+   "label": "prepare",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 295
+  },
+  {
+   "id": "requests.models.PreparedRequest",
+   "label": "PreparedRequest",
+   "kind": "class",
+   "source_file": "models.py",
+   "line": 313
+  },
+  {
+   "id": "requests.models.PreparedRequest.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 334
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare",
+   "label": "prepare",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 351
+  },
+  {
+   "id": "requests.models.PreparedRequest.__repr__",
+   "label": "__repr__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 379
+  },
+  {
+   "id": "requests.models.PreparedRequest.copy",
+   "label": "copy",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 382
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_method",
+   "label": "prepare_method",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 393
+  },
+  {
+   "id": "requests.models.PreparedRequest._get_idna_encoded_host",
+   "label": "_get_idna_encoded_host",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 400
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_url",
+   "label": "prepare_url",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 409
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_headers",
+   "label": "prepare_headers",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 483
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_body",
+   "label": "prepare_body",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 494
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_content_length",
+   "label": "prepare_content_length",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 572
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_auth",
+   "label": "prepare_auth",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 588
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_cookies",
+   "label": "prepare_cookies",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 610
+  },
+  {
+   "id": "requests.models.PreparedRequest.prepare_hooks",
+   "label": "prepare_hooks",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 630
+  },
+  {
+   "id": "requests.models.Response",
+   "label": "Response",
+   "kind": "class",
+   "source_file": "models.py",
+   "line": 640
+  },
+  {
+   "id": "requests.models.Response.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 658
+  },
+  {
+   "id": "requests.models.Response.__enter__",
+   "label": "__enter__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 705
+  },
+  {
+   "id": "requests.models.Response.__exit__",
+   "label": "__exit__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 708
+  },
+  {
+   "id": "requests.models.Response.__getstate__",
+   "label": "__getstate__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 711
+  },
+  {
+   "id": "requests.models.Response.__setstate__",
+   "label": "__setstate__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 719
+  },
+  {
+   "id": "requests.models.Response.__repr__",
+   "label": "__repr__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 727
+  },
+  {
+   "id": "requests.models.Response.__bool__",
+   "label": "__bool__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 730
+  },
+  {
+   "id": "requests.models.Response.__nonzero__",
+   "label": "__nonzero__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 740
+  },
+  {
+   "id": "requests.models.Response.__iter__",
+   "label": "__iter__",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 750
+  },
+  {
+   "id": "requests.models.Response.ok",
+   "label": "ok",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 755
+  },
+  {
+   "id": "requests.models.Response.is_redirect",
+   "label": "is_redirect",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 770
+  },
+  {
+   "id": "requests.models.Response.is_permanent_redirect",
+   "label": "is_permanent_redirect",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 777
+  },
+  {
+   "id": "requests.models.Response.next",
+   "label": "next",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 785
+  },
+  {
+   "id": "requests.models.Response.apparent_encoding",
+   "label": "apparent_encoding",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 790
+  },
+  {
+   "id": "requests.models.Response.iter_content",
+   "label": "iter_content",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 799
+  },
+  {
+   "id": "requests.models.Response.iter_lines",
+   "label": "iter_lines",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 857
+  },
+  {
+   "id": "requests.models.Response.content",
+   "label": "content",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 891
+  },
+  {
+   "id": "requests.models.Response.text",
+   "label": "text",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 910
+  },
+  {
+   "id": "requests.models.Response.json",
+   "label": "json",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 947
+  },
+  {
+   "id": "requests.models.Response.links",
+   "label": "links",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 981
+  },
+  {
+   "id": "requests.models.Response.raise_for_status",
+   "label": "raise_for_status",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 997
+  },
+  {
+   "id": "requests.models.Response.close",
+   "label": "close",
+   "kind": "function",
+   "source_file": "models.py",
+   "line": 1026
+  },
+  {
+   "id": "requests.packages",
+   "label": "requests.packages",
+   "kind": "module",
+   "source_file": "packages.py",
+   "line": 1
+  },
+  {
+   "id": "requests.sessions",
+   "label": "requests.sessions",
+   "kind": "module",
+   "source_file": "sessions.py",
+   "line": 1
+  },
+  {
+   "id": "requests.sessions.merge_setting",
+   "label": "merge_setting",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 61
+  },
+  {
+   "id": "requests.sessions.merge_hooks",
+   "label": "merge_hooks",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 91
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin",
+   "label": "SessionRedirectMixin",
+   "kind": "class",
+   "source_file": "sessions.py",
+   "line": 106
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.get_redirect_target",
+   "label": "get_redirect_target",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 107
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.should_strip_auth",
+   "label": "should_strip_auth",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 127
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "label": "resolve_redirects",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 159
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "label": "rebuild_auth",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 282
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "label": "rebuild_proxies",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 302
+  },
+  {
+   "id": "requests.sessions.SessionRedirectMixin.rebuild_method",
+   "label": "rebuild_method",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 333
+  },
+  {
+   "id": "requests.sessions.Session",
+   "label": "Session",
+   "kind": "class",
+   "source_file": "sessions.py",
+   "line": 356
+  },
+  {
+   "id": "requests.sessions.Session.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 390
+  },
+  {
+   "id": "requests.sessions.Session.__enter__",
+   "label": "__enter__",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 451
+  },
+  {
+   "id": "requests.sessions.Session.__exit__",
+   "label": "__exit__",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 454
+  },
+  {
+   "id": "requests.sessions.Session.prepare_request",
+   "label": "prepare_request",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 457
+  },
+  {
+   "id": "requests.sessions.Session.request",
+   "label": "request",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 500
+  },
+  {
+   "id": "requests.sessions.Session.get",
+   "label": "get",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 593
+  },
+  {
+   "id": "requests.sessions.Session.options",
+   "label": "options",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 604
+  },
+  {
+   "id": "requests.sessions.Session.head",
+   "label": "head",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 615
+  },
+  {
+   "id": "requests.sessions.Session.post",
+   "label": "post",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 626
+  },
+  {
+   "id": "requests.sessions.Session.put",
+   "label": "put",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 639
+  },
+  {
+   "id": "requests.sessions.Session.patch",
+   "label": "patch",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 651
+  },
+  {
+   "id": "requests.sessions.Session.delete",
+   "label": "delete",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 663
+  },
+  {
+   "id": "requests.sessions.Session.send",
+   "label": "send",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 673
+  },
+  {
+   "id": "requests.sessions.Session.merge_environment_settings",
+   "label": "merge_environment_settings",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 750
+  },
+  {
+   "id": "requests.sessions.Session.get_adapter",
+   "label": "get_adapter",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 781
+  },
+  {
+   "id": "requests.sessions.Session.close",
+   "label": "close",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 794
+  },
+  {
+   "id": "requests.sessions.Session.mount",
+   "label": "mount",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 799
+  },
+  {
+   "id": "requests.sessions.Session.__getstate__",
+   "label": "__getstate__",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 810
+  },
+  {
+   "id": "requests.sessions.Session.__setstate__",
+   "label": "__setstate__",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 814
+  },
+  {
+   "id": "requests.sessions.session",
+   "label": "session",
+   "kind": "function",
+   "source_file": "sessions.py",
+   "line": 819
+  },
+  {
+   "id": "requests.status_codes",
+   "label": "requests.status_codes",
+   "kind": "module",
+   "source_file": "status_codes.py",
+   "line": 1
+  },
+  {
+   "id": "requests.status_codes._init",
+   "label": "_init",
+   "kind": "function",
+   "source_file": "status_codes.py",
+   "line": 109
+  },
+  {
+   "id": "requests.structures",
+   "label": "requests.structures",
+   "kind": "module",
+   "source_file": "structures.py",
+   "line": 1
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict",
+   "label": "CaseInsensitiveDict",
+   "kind": "class",
+   "source_file": "structures.py",
+   "line": 13
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 40
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__setitem__",
+   "label": "__setitem__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 46
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__getitem__",
+   "label": "__getitem__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 51
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__delitem__",
+   "label": "__delitem__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 54
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__iter__",
+   "label": "__iter__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 57
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__len__",
+   "label": "__len__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 60
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.lower_items",
+   "label": "lower_items",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 63
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__eq__",
+   "label": "__eq__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 67
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.copy",
+   "label": "copy",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 76
+  },
+  {
+   "id": "requests.structures.CaseInsensitiveDict.__repr__",
+   "label": "__repr__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 79
+  },
+  {
+   "id": "requests.structures.LookupDict",
+   "label": "LookupDict",
+   "kind": "class",
+   "source_file": "structures.py",
+   "line": 83
+  },
+  {
+   "id": "requests.structures.LookupDict.__init__",
+   "label": "__init__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 86
+  },
+  {
+   "id": "requests.structures.LookupDict.__repr__",
+   "label": "__repr__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 90
+  },
+  {
+   "id": "requests.structures.LookupDict.__getitem__",
+   "label": "__getitem__",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 93
+  },
+  {
+   "id": "requests.structures.LookupDict.get",
+   "label": "get",
+   "kind": "function",
+   "source_file": "structures.py",
+   "line": 98
+  },
+  {
+   "id": "requests.utils",
+   "label": "requests.utils",
+   "kind": "module",
+   "source_file": "utils.py",
+   "line": 1
+  },
+  {
+   "id": "requests.utils.dict_to_sequence",
+   "label": "dict_to_sequence",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 126
+  },
+  {
+   "id": "requests.utils.super_len",
+   "label": "super_len",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 135
+  },
+  {
+   "id": "requests.utils.get_netrc_auth",
+   "label": "get_netrc_auth",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 204
+  },
+  {
+   "id": "requests.utils.guess_filename",
+   "label": "guess_filename",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 261
+  },
+  {
+   "id": "requests.utils.extract_zipped_paths",
+   "label": "extract_zipped_paths",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 268
+  },
+  {
+   "id": "requests.utils.atomic_open",
+   "label": "atomic_open",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 306
+  },
+  {
+   "id": "requests.utils.from_key_val_list",
+   "label": "from_key_val_list",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 318
+  },
+  {
+   "id": "requests.utils.to_key_val_list",
+   "label": "to_key_val_list",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 345
+  },
+  {
+   "id": "requests.utils.parse_list_header",
+   "label": "parse_list_header",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 375
+  },
+  {
+   "id": "requests.utils.parse_dict_header",
+   "label": "parse_dict_header",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 407
+  },
+  {
+   "id": "requests.utils.unquote_header_value",
+   "label": "unquote_header_value",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 442
+  },
+  {
+   "id": "requests.utils.dict_from_cookiejar",
+   "label": "dict_from_cookiejar",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 467
+  },
+  {
+   "id": "requests.utils.add_dict_to_cookiejar",
+   "label": "add_dict_to_cookiejar",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 478
+  },
+  {
+   "id": "requests.utils.get_encodings_from_content",
+   "label": "get_encodings_from_content",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 489
+  },
+  {
+   "id": "requests.utils._parse_content_type_header",
+   "label": "_parse_content_type_header",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 514
+  },
+  {
+   "id": "requests.utils.get_encoding_from_headers",
+   "label": "get_encoding_from_headers",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 539
+  },
+  {
+   "id": "requests.utils.stream_decode_response_unicode",
+   "label": "stream_decode_response_unicode",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 564
+  },
+  {
+   "id": "requests.utils.iter_slices",
+   "label": "iter_slices",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 581
+  },
+  {
+   "id": "requests.utils.get_unicode_from_response",
+   "label": "get_unicode_from_response",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 591
+  },
+  {
+   "id": "requests.utils.unquote_unreserved",
+   "label": "unquote_unreserved",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 636
+  },
+  {
+   "id": "requests.utils.requote_uri",
+   "label": "requote_uri",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 660
+  },
+  {
+   "id": "requests.utils.address_in_network",
+   "label": "address_in_network",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 682
+  },
+  {
+   "id": "requests.utils.dotted_netmask",
+   "label": "dotted_netmask",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 697
+  },
+  {
+   "id": "requests.utils.is_ipv4_address",
+   "label": "is_ipv4_address",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 708
+  },
+  {
+   "id": "requests.utils.is_valid_cidr",
+   "label": "is_valid_cidr",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 719
+  },
+  {
+   "id": "requests.utils.set_environ",
+   "label": "set_environ",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 744
+  },
+  {
+   "id": "requests.utils.should_bypass_proxies",
+   "label": "should_bypass_proxies",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 765
+  },
+  {
+   "id": "requests.utils.get_environ_proxies",
+   "label": "get_environ_proxies",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 826
+  },
+  {
+   "id": "requests.utils.select_proxy",
+   "label": "select_proxy",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 838
+  },
+  {
+   "id": "requests.utils.resolve_proxies",
+   "label": "resolve_proxies",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 864
+  },
+  {
+   "id": "requests.utils.default_user_agent",
+   "label": "default_user_agent",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 891
+  },
+  {
+   "id": "requests.utils.default_headers",
+   "label": "default_headers",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 900
+  },
+  {
+   "id": "requests.utils.parse_header_links",
+   "label": "parse_header_links",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 914
+  },
+  {
+   "id": "requests.utils.guess_json_utf",
+   "label": "guess_json_utf",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 957
+  },
+  {
+   "id": "requests.utils.prepend_scheme_if_needed",
+   "label": "prepend_scheme_if_needed",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 989
+  },
+  {
+   "id": "requests.utils.get_auth_from_url",
+   "label": "get_auth_from_url",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 1018
+  },
+  {
+   "id": "requests.utils.check_header_validity",
+   "label": "check_header_validity",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 1034
+  },
+  {
+   "id": "requests.utils._validate_header_part",
+   "label": "_validate_header_part",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 1045
+  },
+  {
+   "id": "requests.utils.urldefragauth",
+   "label": "urldefragauth",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 1064
+  },
+  {
+   "id": "requests.utils.rewind_body",
+   "label": "rewind_body",
+   "kind": "function",
+   "source_file": "utils.py",
+   "line": 1081
+  }
+ ],
+ "links": [
+  {
+   "source": "requests",
+   "target": "requests.check_compatibility",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests",
+   "target": "requests._check_cryptography",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests._internal_utils",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests._internal_utils",
+   "target": "requests._internal_utils.unicode_is_ascii",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.adapters._urllib3_request_context",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.adapters.BaseAdapter",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.BaseAdapter",
+   "target": "requests.adapters.BaseAdapter.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.BaseAdapter",
+   "target": "requests.adapters.BaseAdapter.send",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.BaseAdapter",
+   "target": "requests.adapters.BaseAdapter.close",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.adapters.HTTPAdapter",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.__getstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.__setstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.init_poolmanager",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.cert_verify",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.build_response",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.get_connection",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.close",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.request_url",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.add_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.proxy_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.HTTPAdapter.send",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.request",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.get",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.options",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.head",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.post",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.put",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.patch",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.api",
+   "target": "requests.api.delete",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.auth._basic_auth_str",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.auth.AuthBase",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.AuthBase",
+   "target": "requests.auth.AuthBase.__call__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.auth.HTTPBasicAuth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth",
+   "target": "requests.auth.HTTPBasicAuth.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth",
+   "target": "requests.auth.HTTPBasicAuth.__eq__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth",
+   "target": "requests.auth.HTTPBasicAuth.__ne__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth",
+   "target": "requests.auth.HTTPBasicAuth.__call__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.auth.HTTPProxyAuth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPProxyAuth",
+   "target": "requests.auth.HTTPProxyAuth.__call__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.auth.HTTPDigestAuth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.init_per_thread_state",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.build_digest_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.handle_redirect",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.handle_401",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.__call__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.__eq__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.HTTPDigestAuth.__ne__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.compat",
+   "target": "requests.compat._resolve_char_detection",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.MockRequest",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_type",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_host",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_origin_req_host",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_full_url",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.is_unverifiable",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.has_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.add_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.add_unredirected_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.get_new_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.unverifiable",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.origin_req_host",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockRequest",
+   "target": "requests.cookies.MockRequest.host",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.MockResponse",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockResponse",
+   "target": "requests.cookies.MockResponse.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockResponse",
+   "target": "requests.cookies.MockResponse.info",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.MockResponse",
+   "target": "requests.cookies.MockResponse.getheaders",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.extract_cookies_to_jar",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.get_cookie_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.remove_cookie_by_name",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.CookieConflictError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.RequestsCookieJar",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.get",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.set",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.iterkeys",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.keys",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.itervalues",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.values",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.iteritems",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.list_domains",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.list_paths",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.multiple_domains",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.get_dict",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__contains__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__getitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__setitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__delitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar._find",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar._find_no_duplicates",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__getstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.__setstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.copy",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar",
+   "target": "requests.cookies.RequestsCookieJar.get_policy",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies._copy_cookie_jar",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.create_cookie",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.morsel_to_cookie",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.cookies.merge_cookies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.RequestException",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions.RequestException",
+   "target": "requests.exceptions.RequestException.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.InvalidJSONError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.JSONDecodeError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions.JSONDecodeError",
+   "target": "requests.exceptions.JSONDecodeError.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions.JSONDecodeError",
+   "target": "requests.exceptions.JSONDecodeError.__reduce__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.HTTPError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ProxyError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.SSLError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.Timeout",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ConnectTimeout",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ReadTimeout",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.URLRequired",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.TooManyRedirects",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.MissingSchema",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.InvalidSchema",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.InvalidHeader",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.InvalidProxyURL",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ChunkedEncodingError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.ContentDecodingError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.StreamConsumedError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.RetryError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.UnrewindableBodyError",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.RequestsWarning",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.FileModeWarning",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.exceptions.RequestsDependencyWarning",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.help",
+   "target": "requests.help._implementation",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.help",
+   "target": "requests.help.info",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.help",
+   "target": "requests.help.main",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.hooks",
+   "target": "requests.hooks.default_hooks",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.hooks",
+   "target": "requests.hooks.dispatch_hook",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.models.RequestEncodingMixin",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin",
+   "target": "requests.models.RequestEncodingMixin.path_url",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin",
+   "target": "requests.models.RequestEncodingMixin._encode_params",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin",
+   "target": "requests.models.RequestEncodingMixin._encode_files",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.models.RequestHooksMixin",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.RequestHooksMixin",
+   "target": "requests.models.RequestHooksMixin.register_hook",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.RequestHooksMixin",
+   "target": "requests.models.RequestHooksMixin.deregister_hook",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.models.Request",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Request",
+   "target": "requests.models.Request.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Request",
+   "target": "requests.models.Request.__repr__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Request",
+   "target": "requests.models.Request.prepare",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.models.PreparedRequest",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.__repr__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.copy",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_method",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest._get_idna_encoded_host",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_url",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_body",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_content_length",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_auth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_cookies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.PreparedRequest.prepare_hooks",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.models.Response",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__enter__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__exit__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__getstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__setstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__repr__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__bool__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__nonzero__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.__iter__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.ok",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.is_redirect",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.is_permanent_redirect",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.next",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.apparent_encoding",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.iter_content",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.iter_lines",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.content",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.text",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.json",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.links",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.raise_for_status",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models.Response",
+   "target": "requests.models.Response.close",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.sessions.merge_setting",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.sessions.merge_hooks",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.sessions.SessionRedirectMixin",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.get_redirect_target",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.should_strip_auth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_method",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.sessions.Session",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.__enter__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.__exit__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.prepare_request",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.request",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.get",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.options",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.head",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.post",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.put",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.patch",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.delete",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.send",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.merge_environment_settings",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.get_adapter",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.close",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.mount",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.__getstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.Session.__setstate__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.sessions.session",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.status_codes",
+   "target": "requests.status_codes._init",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__setitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__getitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__delitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__iter__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__len__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.lower_items",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__eq__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.copy",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict",
+   "target": "requests.structures.CaseInsensitiveDict.__repr__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures",
+   "target": "requests.structures.LookupDict",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.LookupDict",
+   "target": "requests.structures.LookupDict.__init__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.LookupDict",
+   "target": "requests.structures.LookupDict.__repr__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.LookupDict",
+   "target": "requests.structures.LookupDict.__getitem__",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures.LookupDict",
+   "target": "requests.structures.LookupDict.get",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.dict_to_sequence",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.super_len",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_netrc_auth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.guess_filename",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.extract_zipped_paths",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.atomic_open",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.from_key_val_list",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.to_key_val_list",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.parse_list_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.parse_dict_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.unquote_header_value",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.dict_from_cookiejar",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.add_dict_to_cookiejar",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_encodings_from_content",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils._parse_content_type_header",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_encoding_from_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.stream_decode_response_unicode",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.iter_slices",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_unicode_from_response",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.unquote_unreserved",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.requote_uri",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.address_in_network",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.dotted_netmask",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.is_ipv4_address",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.is_valid_cidr",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.set_environ",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.should_bypass_proxies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_environ_proxies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.select_proxy",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.resolve_proxies",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.default_user_agent",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.default_headers",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.parse_header_links",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.guess_json_utf",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.prepend_scheme_if_needed",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.get_auth_from_url",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.check_header_validity",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils._validate_header_part",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.urldefragauth",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.utils.rewind_body",
+   "relation": "contains",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests._internal_utils",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.auth",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.cookies",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.models",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.structures",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters",
+   "target": "requests.models",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests._internal_utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.cookies",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.auth",
+   "target": "requests.utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests._internal_utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.cookies",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.exceptions",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests._internal_utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.auth",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.cookies",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.hooks",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.status_codes",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.structures",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.models",
+   "target": "requests.utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.packages",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests._internal_utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.adapters",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.auth",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.cookies",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.hooks",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.models",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.status_codes",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.structures",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.sessions",
+   "target": "requests.utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.status_codes",
+   "target": "requests.structures",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.structures",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.__version__",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests._internal_utils",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.compat",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.cookies",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.exceptions",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.utils",
+   "target": "requests.structures",
+   "relation": "imports",
+   "confidence": "EXTRACTED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter",
+   "target": "requests.adapters.BaseAdapter",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth",
+   "target": "requests.auth.AuthBase",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPProxyAuth",
+   "target": "requests.auth.HTTPBasicAuth",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth",
+   "target": "requests.auth.AuthBase",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.InvalidJSONError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.JSONDecodeError",
+   "target": "requests.exceptions.InvalidJSONError",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.HTTPError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ConnectionError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ProxyError",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.SSLError",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.Timeout",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ConnectTimeout",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ConnectTimeout",
+   "target": "requests.exceptions.Timeout",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ReadTimeout",
+   "target": "requests.exceptions.Timeout",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.URLRequired",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.TooManyRedirects",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.MissingSchema",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.InvalidSchema",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.InvalidURL",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.InvalidHeader",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.InvalidProxyURL",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ChunkedEncodingError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.ContentDecodingError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.StreamConsumedError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.RetryError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.UnrewindableBodyError",
+   "target": "requests.exceptions.RequestException",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.FileModeWarning",
+   "target": "requests.exceptions.RequestsWarning",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.exceptions.RequestsDependencyWarning",
+   "target": "requests.exceptions.RequestsWarning",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Request",
+   "target": "requests.models.RequestHooksMixin",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.RequestEncodingMixin",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest",
+   "target": "requests.models.RequestHooksMixin",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session",
+   "target": "requests.sessions.SessionRedirectMixin",
+   "relation": "inherits",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.__init__",
+   "target": "requests.adapters.HTTPAdapter.init_poolmanager",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.__setstate__",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.__setstate__",
+   "target": "requests.adapters.HTTPAdapter.init_poolmanager",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "target": "requests.utils.get_auth_from_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "target": "requests.adapters.HTTPAdapter.proxy_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.build_response",
+   "target": "requests.models.Response",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.build_response",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.build_response",
+   "target": "requests.utils.get_encoding_from_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.build_response",
+   "target": "requests.cookies.extract_cookies_to_jar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
+   "target": "requests.adapters._urllib3_request_context",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.utils.select_proxy",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.utils.prepend_scheme_if_needed",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "target": "requests.exceptions.InvalidProxyURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection",
+   "target": "requests.utils.select_proxy",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection",
+   "target": "requests.utils.prepend_scheme_if_needed",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection",
+   "target": "requests.adapters.HTTPAdapter.proxy_manager_for",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.get_connection",
+   "target": "requests.exceptions.InvalidProxyURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.close",
+   "target": "requests.cookies.RequestsCookieJar.values",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.request_url",
+   "target": "requests.utils.select_proxy",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.request_url",
+   "target": "requests.utils.urldefragauth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.proxy_headers",
+   "target": "requests.utils.get_auth_from_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.proxy_headers",
+   "target": "requests.auth._basic_auth_str",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.adapters.HTTPAdapter.cert_verify",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.adapters.HTTPAdapter.request_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.adapters.HTTPAdapter.add_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.adapters.HTTPAdapter.build_response",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.adapters.HTTPAdapter.get_connection_with_tls_context",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.ProxyError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.RetryError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.SSLError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.ConnectTimeout",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.ReadTimeout",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.adapters.HTTPAdapter.send",
+   "target": "requests.exceptions.InvalidHeader",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.api.request",
+   "target": "requests.sessions.Session",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth._basic_auth_str",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPBasicAuth.__call__",
+   "target": "requests.auth._basic_auth_str",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPProxyAuth.__call__",
+   "target": "requests.auth._basic_auth_str",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.handle_401",
+   "target": "requests.utils.parse_dict_header",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.handle_401",
+   "target": "requests.cookies.extract_cookies_to_jar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.handle_401",
+   "target": "requests.models.PreparedRequest.prepare_cookies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.handle_401",
+   "target": "requests.auth.HTTPDigestAuth.build_digest_header",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.__call__",
+   "target": "requests.auth.HTTPDigestAuth.init_per_thread_state",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.__call__",
+   "target": "requests.models.RequestHooksMixin.register_hook",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.auth.HTTPDigestAuth.__call__",
+   "target": "requests.auth.HTTPDigestAuth.build_digest_header",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.MockRequest.get_origin_req_host",
+   "target": "requests.cookies.MockRequest.get_host",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.MockRequest.get_full_url",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.MockRequest.unverifiable",
+   "target": "requests.cookies.MockRequest.is_unverifiable",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.MockRequest.origin_req_host",
+   "target": "requests.cookies.MockRequest.get_origin_req_host",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.MockRequest.host",
+   "target": "requests.cookies.MockRequest.get_host",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.extract_cookies_to_jar",
+   "target": "requests.cookies.MockRequest",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.extract_cookies_to_jar",
+   "target": "requests.cookies.MockResponse",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.get_cookie_header",
+   "target": "requests.cookies.MockRequest",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.get_cookie_header",
+   "target": "requests.cookies.MockRequest.get_new_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.get",
+   "target": "requests.cookies.RequestsCookieJar._find_no_duplicates",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.set",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.set",
+   "target": "requests.cookies.remove_cookie_by_name",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.set",
+   "target": "requests.cookies.morsel_to_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.set",
+   "target": "requests.cookies.create_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.keys",
+   "target": "requests.cookies.RequestsCookieJar.iterkeys",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.values",
+   "target": "requests.cookies.RequestsCookieJar.itervalues",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.items",
+   "target": "requests.cookies.RequestsCookieJar.iteritems",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.__getitem__",
+   "target": "requests.cookies.RequestsCookieJar._find_no_duplicates",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.__setitem__",
+   "target": "requests.cookies.RequestsCookieJar.set",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.__delitem__",
+   "target": "requests.cookies.remove_cookie_by_name",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.update",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar._find_no_duplicates",
+   "target": "requests.cookies.CookieConflictError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.__setstate__",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.copy",
+   "target": "requests.cookies.RequestsCookieJar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.copy",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.RequestsCookieJar.copy",
+   "target": "requests.cookies.RequestsCookieJar.get_policy",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies._copy_cookie_jar",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.create_cookie",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.create_cookie",
+   "target": "requests.cookies.RequestsCookieJar.set",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.morsel_to_cookie",
+   "target": "requests.cookies.create_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.cookiejar_from_dict",
+   "target": "requests.cookies.RequestsCookieJar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.cookiejar_from_dict",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.cookiejar_from_dict",
+   "target": "requests.cookies.create_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.merge_cookies",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.merge_cookies",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.cookies.merge_cookies",
+   "target": "requests.cookies.RequestsCookieJar.set_cookie",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.help.info",
+   "target": "requests.help._implementation",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin._encode_params",
+   "target": "requests.utils.to_key_val_list",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin._encode_files",
+   "target": "requests.utils.to_key_val_list",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.RequestEncodingMixin._encode_files",
+   "target": "requests.utils.guess_filename",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Request.__init__",
+   "target": "requests.hooks.default_hooks",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Request.__init__",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Request.__init__",
+   "target": "requests.models.RequestHooksMixin.register_hook",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Request.prepare",
+   "target": "requests.models.PreparedRequest",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.__init__",
+   "target": "requests.hooks.default_hooks",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_method",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_cookies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_body",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare",
+   "target": "requests.models.PreparedRequest.prepare_hooks",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.copy",
+   "target": "requests.models.PreparedRequest",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.copy",
+   "target": "requests.cookies._copy_cookie_jar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_method",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests.models.RequestEncodingMixin._encode_params",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests.utils.requote_uri",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests.exceptions.MissingSchema",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests._internal_utils.unicode_is_ascii",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_url",
+   "target": "requests.models.PreparedRequest._get_idna_encoded_host",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_headers",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_headers",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_headers",
+   "target": "requests.utils.check_header_validity",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_headers",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_body",
+   "target": "requests.models.PreparedRequest.prepare_content_length",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_body",
+   "target": "requests.utils.super_len",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_body",
+   "target": "requests.models.RequestEncodingMixin._encode_files",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_body",
+   "target": "requests.exceptions.InvalidJSONError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_body",
+   "target": "requests.models.RequestEncodingMixin._encode_params",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_content_length",
+   "target": "requests.utils.super_len",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_auth",
+   "target": "requests.utils.get_auth_from_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_auth",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_auth",
+   "target": "requests.models.PreparedRequest.prepare_content_length",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_auth",
+   "target": "requests.auth.HTTPBasicAuth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_cookies",
+   "target": "requests.cookies.get_cookie_header",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_cookies",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.PreparedRequest.prepare_hooks",
+   "target": "requests.models.RequestHooksMixin.register_hook",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.__init__",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.__init__",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.__setstate__",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.__iter__",
+   "target": "requests.models.Response.iter_content",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.ok",
+   "target": "requests.models.Response.raise_for_status",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.utils.iter_slices",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.exceptions.StreamConsumedError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.utils.stream_decode_response_unicode",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.exceptions.ChunkedEncodingError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.exceptions.ContentDecodingError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_content",
+   "target": "requests.exceptions.ConnectionError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.iter_lines",
+   "target": "requests.models.Response.iter_content",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.content",
+   "target": "requests.models.Response.iter_content",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.json",
+   "target": "requests.utils.guess_json_utf",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.links",
+   "target": "requests.utils.parse_header_links",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.models.Response.raise_for_status",
+   "target": "requests.exceptions.HTTPError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.merge_setting",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.merge_setting",
+   "target": "requests.utils.to_key_val_list",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.merge_setting",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.merge_hooks",
+   "target": "requests.sessions.merge_setting",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.get_redirect_target",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.sessions.SessionRedirectMixin.get_redirect_target",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests._internal_utils.to_native_string",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_method",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.cookies.extract_cookies_to_jar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.cookies.merge_cookies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.models.PreparedRequest.prepare_cookies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.exceptions.TooManyRedirects",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.utils.requote_uri",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "target": "requests.utils.rewind_body",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "target": "requests.sessions.SessionRedirectMixin.should_strip_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "target": "requests.utils.get_netrc_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_auth",
+   "target": "requests.models.PreparedRequest.prepare_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "target": "requests.utils.resolve_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "target": "requests.utils.get_auth_from_url",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.SessionRedirectMixin.rebuild_proxies",
+   "target": "requests.auth._basic_auth_str",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__init__",
+   "target": "requests.utils.default_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__init__",
+   "target": "requests.hooks.default_hooks",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__init__",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__init__",
+   "target": "requests.sessions.Session.mount",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__init__",
+   "target": "requests.adapters.HTTPAdapter",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.cookies.merge_cookies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.models.PreparedRequest",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.utils.get_netrc_auth",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.cookies.RequestsCookieJar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.sessions.merge_setting",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.prepare_request",
+   "target": "requests.sessions.merge_hooks",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.request",
+   "target": "requests.models.Request",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.request",
+   "target": "requests.sessions.Session.prepare_request",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.request",
+   "target": "requests.sessions.Session.merge_environment_settings",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.request",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.sessions.Session.get_adapter",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.hooks.dispatch_hook",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.cookies.extract_cookies_to_jar",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.utils.resolve_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.sessions.SessionRedirectMixin.resolve_redirects",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.send",
+   "target": "requests.models.Response.next",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.merge_environment_settings",
+   "target": "requests.sessions.merge_setting",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.merge_environment_settings",
+   "target": "requests.utils.get_environ_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.merge_environment_settings",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.get_adapter",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.get_adapter",
+   "target": "requests.exceptions.InvalidSchema",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.close",
+   "target": "requests.cookies.RequestsCookieJar.values",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.Session.__setstate__",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.sessions.session",
+   "target": "requests.sessions.Session",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.status_codes._init",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.__init__",
+   "target": "requests.cookies.RequestsCookieJar.update",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.__iter__",
+   "target": "requests.cookies.RequestsCookieJar.values",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.lower_items",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.__eq__",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.__eq__",
+   "target": "requests.structures.CaseInsensitiveDict.lower_items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.copy",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.copy",
+   "target": "requests.cookies.RequestsCookieJar.values",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.structures.CaseInsensitiveDict.__repr__",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.dict_to_sequence",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.extract_zipped_paths",
+   "target": "requests.utils.atomic_open",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.to_key_val_list",
+   "target": "requests.cookies.RequestsCookieJar.items",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.parse_list_header",
+   "target": "requests.utils.unquote_header_value",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.parse_dict_header",
+   "target": "requests.utils.unquote_header_value",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.add_dict_to_cookiejar",
+   "target": "requests.cookies.cookiejar_from_dict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.get_encoding_from_headers",
+   "target": "requests.utils._parse_content_type_header",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.get_unicode_from_response",
+   "target": "requests.utils.get_encoding_from_headers",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.unquote_unreserved",
+   "target": "requests.exceptions.InvalidURL",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.requote_uri",
+   "target": "requests.utils.unquote_unreserved",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.address_in_network",
+   "target": "requests.utils.dotted_netmask",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.should_bypass_proxies",
+   "target": "requests.utils.is_ipv4_address",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.should_bypass_proxies",
+   "target": "requests.utils.set_environ",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.should_bypass_proxies",
+   "target": "requests.utils.is_valid_cidr",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.should_bypass_proxies",
+   "target": "requests.utils.address_in_network",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.get_environ_proxies",
+   "target": "requests.utils.should_bypass_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.resolve_proxies",
+   "target": "requests.utils.get_environ_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.resolve_proxies",
+   "target": "requests.utils.should_bypass_proxies",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.default_headers",
+   "target": "requests.structures.CaseInsensitiveDict",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.default_headers",
+   "target": "requests.utils.default_user_agent",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.check_header_validity",
+   "target": "requests.utils._validate_header_part",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils._validate_header_part",
+   "target": "requests.exceptions.InvalidHeader",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  },
+  {
+   "source": "requests.utils.rewind_body",
+   "target": "requests.exceptions.UnrewindableBodyError",
+   "relation": "calls",
+   "confidence": "INFERRED"
+  }
+ ]
+}
