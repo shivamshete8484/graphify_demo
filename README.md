@@ -39,7 +39,7 @@ The selected codebase name is put into ADK session state each turn, so the agent
 ## Run it (PowerShell)
 
 ```powershell
-cd C:\Users\shete\OneDrive\Desktop\graphify
+cd folder
 python -m venv .venv                 # once
 .venv\Scripts\Activate.ps1           # every new terminal
 pip install -r requirements.txt      # once
