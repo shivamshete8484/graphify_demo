@@ -4,7 +4,7 @@ __pycache__/
 
 # Virtual environment
 .venv/
-
+graphs/
 # Secrets: keep your real .env local, commit only the template
 .env
 !.env.example
