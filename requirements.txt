@@ -3,3 +3,5 @@ mcp==2.3.0
 gradio==6.33.0
 networkx==3.6.1
 python-dotenv==1.2.4
+# Only needed for local_graphify_client.py (runs the graphify MCP server locally):
+graphifyy[mcp]==0.9.124
