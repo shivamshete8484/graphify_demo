@@ -59,18 +59,6 @@ python agent.py flask "How does routing work?"     # one question from the termi
 
 Settings (environment variables): `GRAPHIFY_MODEL` (default `gemini-3.5-flash-lite`), `GRAPHIFY_GRAPHS_DIR` (default `./graphs`), `GRAPHIFY_PORT` (default `8765`), `GRAPHIFY_MCP_URL`, `GRAPHIFY_GRAPH` (codebase to load at server start).
 
-## The graphs
-
-The folder had no graphs, so `build_graphs.py` creates sample ones for 8 real Python packages already installed on this machine: flask, click, jinja2, werkzeug, requests, httpx, rich, fastapi. It uses Python's `ast` module to find modules, classes and functions, and `contains`, `imports`, `inherits` and `calls` edges. It writes graphify's node-link format (`nodes` + `links`).
-
-To use your own repos instead:
-
-```powershell
-python build_graphs.py myrepo=C:\code\myrepo
-```
-
-Or drop a real graphify output into `graphs/<name>/graph.json`. The server reads any node-link JSON with `nodes` and `links` (or `edges`). The tools read the `label`, `kind` and `source_file` fields when they are there.
-
 ## Separate script: the real graphify MCP server
 
 `real_graphify_client.py` is not part of the demo app. It connects to the official graphify MCP server (`graphifyy` package) using the standard MCP client pattern: `StdioServerParameters`, then `stdio_client`, then `ClientSession.initialize()`, then `list_tools` / `call_tool`. It lists the tools and runs a few example queries on one graph.json.
