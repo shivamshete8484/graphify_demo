@@ -11,8 +11,10 @@ graphify/
 ├── server.py         MCP server (Streamable HTTP, port 8765)
 ├── agent.py          Google ADK agent + helpers to switch codebase
 ├── app.py            Gradio UI (port 7860); starts the server if needed
-├── build_graphs.py   builds the sample graphs/<repo>/graph.json files
-├── real_graphify_client.py  separate script: talks to the REAL graphify MCP server
+├── local_agent.py    ADK agent on the OFFICIAL graphify server, run locally (stdio)
+├── local_app.py      Gradio UI for local_agent.py (port 7861)
+├── local_graphify_client.py  terminal client for the official server, run locally
+├── remote_graphify_client.py terminal client for the hosted Graphify MCP (OAuth)
 ├── graphs/           one folder per codebase, each with a graph.json
 └── requirements.txt
 ```
@@ -44,7 +46,6 @@ python -m venv .venv                 # once
 .venv\Scripts\Activate.ps1           # every new terminal
 pip install -r requirements.txt      # once
 copy .env.example .env               # once, then put your Gemini key in .env
-python build_graphs.py               # only if graphs/ is empty
 python app.py                        # open http://127.0.0.1:7860
 ```
 
@@ -59,17 +60,21 @@ python agent.py flask "How does routing work?"     # one question from the termi
 
 Settings (environment variables): `GRAPHIFY_MODEL` (default `gemini-3.5-flash-lite`), `GRAPHIFY_GRAPHS_DIR` (default `./graphs`), `GRAPHIFY_PORT` (default `8765`), `GRAPHIFY_MCP_URL`, `GRAPHIFY_GRAPH` (codebase to load at server start).
 
-## Separate script: the real graphify MCP server
+## Using the official graphify MCP server locally
 
-`real_graphify_client.py` is not part of the demo app. It connects to the official graphify MCP server (`graphifyy` package) using the standard MCP client pattern: `StdioServerParameters`, then `stdio_client`, then `ClientSession.initialize()`, then `list_tools` / `call_tool`. It lists the tools and runs a few example queries on one graph.json.
+Use these when the hosted endpoint (`https://api.graphify.com/mcp`) is blocked. They start the official server from the `graphifyy` package on your machine (`python -m graphify.serve graphs/<name>/graph.json`, over stdio), so nothing goes over the network except the Gemini calls.
+
+- **`local_app.py`**: the same UI as `app.py`, but its agent (`local_agent.py`) uses the official server's tools (`query_graph`, `get_node`, `get_neighbors`, `shortest_path`, `affected`, `god_nodes`, ...).
+- The official server loads one graph.json when it starts and has no switch tool. So **changing the dropdown restarts the server** with the chosen graph.json, and the chat shows "Loading graph..." meanwhile. That takes a few seconds for BillingCenter and about a second for small graphs. Questions after that are fast.
+- A question that names another codebase switches to it first, and the dropdown follows. The chat history is kept across switches.
+- Each browser tab gets its own server process.
 
 ```powershell
-pip install "graphifyy[mcp]"                     # once (already in requirements.txt)
-python real_graphify_client.py                   # uses graphs/flask/graph.json
-python real_graphify_client.py graphs/httpx/graph.json Client "how are requests sent"
+pip install -r requirements.txt                  # includes graphifyy[mcp]
+python local_app.py                              # open http://127.0.0.1:7861
+python local_agent.py flask "How does routing work?"   # one question from the terminal
+python local_graphify_client.py BillingCenter    # call the tools yourself: list / schema / call
 ```
-
-Arguments: `[graph.json] [symbol to look up] [free-text question]`. The real server is started with one graph.json and stays on it. To use another codebase, run the script again with a different file.
 
 ## Commands at a glance
 
@@ -78,7 +83,10 @@ Arguments: `[graph.json] [symbol to look up] [free-text question]`. The real ser
 | Demo app (our server + ADK agent + UI) | `python app.py` |
 | Our MCP server on its own | `python server.py` |
 | One agent question from the terminal | `python agent.py flask "How does routing work?"` |
-| Real graphify MCP server script | `python real_graphify_client.py [graph.json] [symbol] [question]` |
+| Demo app on the official graphify server (local) | `python local_app.py` |
+| One question, official server | `python local_agent.py flask "How does routing work?"` |
+| Official server tools by hand | `python local_graphify_client.py [codebase or graph.json]` |
+| Hosted Graphify MCP (OAuth) | `python remote_graphify_client.py` |
 
 ## Assumptions (change these if they don't fit)
 
